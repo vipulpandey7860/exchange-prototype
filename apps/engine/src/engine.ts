@@ -64,7 +64,6 @@ export class Engine {
           this.addUser(message.userId, message.balances);
           return { success: true, message: "User added successfully" };
         } catch (error) {
-          ("error", error);
           throw new Error(error instanceof Error ? error.message : "something went wrong");
         }
     }
