@@ -30,7 +30,7 @@ A Turborepo-based monorepo for a microservices centralized exchange with separat
 4. **WebSocket Service** (`apps/ws/`)
    - Broadcasts real-time updates to clients
    - Subscribes to Redis channels: `trade@{market}`, `depth@{market}`
-   - (TODO: implement actual WebSocket server)
+   - Hosts a WebSocket server on port `3001` and forwards subscribed channel updates to connected clients
 
 ## Communication Flow
 
@@ -113,9 +113,4 @@ npm run dev
 ## TODO
 
 - Implement actual database persistence in DB service
-- Implement WebSocket server in WS service
 - Load order books and user balances from DB on startup
-- Add authentication/authorization
-- Add more markets (currently only BTC_INR)
-- Add proper error handling and logging
-- Add monitoring and metrics
